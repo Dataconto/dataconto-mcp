@@ -1,0 +1,10 @@
+{
+  "name": "dataconto",
+  "version": "1.2.0",
+  "description": "See which AI companies and data buyers take a company's business records or private source code, with each program's published terms and the date they were checked.",
+  "mcpServers": {
+    "dataconto": {
+      "httpUrl": "https://dataconto.com/mcp"
+    }
+  }
+}
