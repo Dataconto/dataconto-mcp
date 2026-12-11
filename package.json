@@ -1,0 +1,26 @@
+{
+  "name": "dataconto-mcp",
+  "displayName": "Dataconto",
+  "version": "1.2.0",
+  "description": "See which AI companies and data buyers take a company's business records or private source code, with each program's published terms and the date they were checked.",
+  "homepage": "https://dataconto.com/open-data#mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dataconto/dataconto-mcp.git"
+  },
+  "author": {
+    "name": "Dataconto",
+    "url": "https://dataconto.com"
+  },
+  "license": "MIT",
+  "private": true,
+  "keywords": [
+    "ai-training-data",
+    "data-licensing",
+    "company-records",
+    "source-code",
+    "open-data",
+    "mcp",
+    "mcp-server"
+  ]
+}
